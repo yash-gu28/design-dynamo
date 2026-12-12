@@ -150,7 +150,45 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes device-marquee-scroll {
+      from { transform: translate3d(0, 0, 0); }
+      to { transform: translate3d(-50%, 0, 0); }
+    }
+    .device-marquee-viewport {
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+    }
+    .device-marquee-viewport::-webkit-scrollbar {
+      display: none;
+    }
+    .device-marquee-track {
+      display: flex;
+      width: max-content;
+      gap: 16px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .device-marquee-viewport:not(.is-paused) {
+        overflow-x: hidden;
+      }
+      .device-marquee-track {
+        animation: device-marquee-scroll 42s linear infinite;
+        will-change: transform;
+      }
+      .device-marquee-viewport:hover .device-marquee-track,
+      .device-marquee-viewport:focus-within .device-marquee-track,
+      .device-marquee-viewport.is-paused .device-marquee-track {
+        animation-play-state: paused;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #device-marquee-clone {
+        display: none;
+      }
+    }
+  </style>
   <script>
     try {
       if (localStorage.getItem('aravalli_theme') === 'dark') {
@@ -554,6 +592,201 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-sm inline-flex items-center gap-gutter-xs">Enquire Now <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span></span>
               </div>
             </a>
+          </div>
+
+          <!-- Moving Multi-Device Showcase (Laptop, Tablet & Mobile) -->
+          <div class="pt-gutter-lg border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md" aria-label="All client websites running across laptop, tablet, and mobile devices">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg lg:text-headline-sm text-light-on-surface dark:text-dark-on-surface">
+                  Built &amp; Tested Across Laptop, Tablet &amp; Mobile
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Every site adapts seamlessly across desktop screens, tablets, and smartphones.
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-label-lg text-light-primary dark:text-dark-primary" aria-hidden="true">devices</span>
+                  <span>Laptop · Tablet · Mobile</span>
+                </span>
+                <button id="marquee-toggle" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                  <span id="marquee-toggle-icon" class="material-symbols-outlined text-label-lg" aria-hidden="true">pause</span>
+                  <span id="marquee-toggle-label">Pause</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="device-marquee-viewport" class="device-marquee-viewport py-1">
+              <div id="device-marquee-track" class="device-marquee-track">
+                <div id="device-marquee-primary" class="flex items-stretch gap-gutter-md">
+                  <!-- Slide 1: Raj Rajeshwari Haveli -->
+                  <a href="https://www.rajrajeshwarihaveli.com/" target="_blank" rel="noopener" class="w-[300px] sm:w-[380px] lg:w-[440px] shrink-0 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change p-gutter-md flex flex-col gap-gutter-md">
+                    <div class="relative h-44 sm:h-52 lg:h-56 w-full rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-3 flex items-center justify-center overflow-hidden">
+                      <div class="w-[78%] flex flex-col items-center -mt-2">
+                        <div class="w-full aspect-[16/10] rounded-t-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-md relative">
+                          <img src="./rajrajeshwari-haveli.jpg" alt="Raj Rajeshwari Haveli on laptop" width="1024" height="582" loading="lazy" decoding="async" class="w-full h-full object-cover object-center">
+                        </div>
+                        <div class="w-[110%] h-1.5 rounded-b-full bg-[#757682]/60 dark:bg-[#8F909D]/60"></div>
+                      </div>
+                      <div class="absolute left-2.5 bottom-2.5 w-[33%] aspect-[3/4] rounded-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-lg">
+                        <img src="./rajrajeshwari-haveli.jpg" alt="Raj Rajeshwari Haveli on tablet" width="1024" height="582" loading="lazy" decoding="async" class="w-full h-full object-cover object-center">
+                      </div>
+                      <div class="absolute right-2.5 bottom-2.5 w-[19%] aspect-[9/18] rounded-lg border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-xl">
+                        <div class="mx-auto mt-0.5 mb-0.5 w-4 h-0.5 rounded-full bg-[#444651]"></div>
+                        <img src="./rajrajeshwari-haveli.jpg" alt="Raj Rajeshwari Haveli on mobile" width="1024" height="582" loading="lazy" decoding="async" class="w-full h-full object-cover object-center">
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <div>
+                        <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Raj Rajeshwari Haveli</p>
+                        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Laptop · Tablet · Mobile</p>
+                      </div>
+                      <span class="font-label text-label-md text-light-primary dark:text-dark-primary inline-flex items-center gap-0.5 shrink-0">Visit <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+                    </div>
+                  </a>
+
+                  <!-- Slide 2: Park Dental Multispeciality Clinic -->
+                  <a href="https://park-dental-multispeciality-clinic.vercel.app/" target="_blank" rel="noopener" class="w-[300px] sm:w-[380px] lg:w-[440px] shrink-0 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change p-gutter-md flex flex-col gap-gutter-md">
+                    <div class="relative h-44 sm:h-52 lg:h-56 w-full rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-3 flex items-center justify-center overflow-hidden">
+                      <div class="w-[78%] flex flex-col items-center -mt-2">
+                        <div class="w-full aspect-[16/10] rounded-t-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-md">
+                          <img src="./park-dental.jpg" alt="Park Dental Clinic on laptop" width="1024" height="610" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="w-[110%] h-1.5 rounded-b-full bg-[#757682]/60 dark:bg-[#8F909D]/60"></div>
+                      </div>
+                      <div class="absolute left-2.5 bottom-2.5 w-[33%] aspect-[3/4] rounded-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-lg">
+                        <img src="./park-dental.jpg" alt="Park Dental Clinic on tablet" width="1024" height="610" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+                      </div>
+                      <div class="absolute right-2.5 bottom-2.5 w-[19%] aspect-[9/18] rounded-lg border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-xl">
+                        <div class="mx-auto mt-0.5 mb-0.5 w-4 h-0.5 rounded-full bg-[#444651]"></div>
+                        <img src="./park-dental.jpg" alt="Park Dental Clinic on mobile" width="1024" height="610" loading="lazy" decoding="async" class="w-full h-full object-cover object-left-top">
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <div>
+                        <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Park Dental Clinic</p>
+                        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Laptop · Tablet · Mobile</p>
+                      </div>
+                      <span class="font-label text-label-md text-light-primary dark:text-dark-primary inline-flex items-center gap-0.5 shrink-0">Visit <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+                    </div>
+                  </a>
+
+                  <!-- Slide 3: Jaipur Weight Loss Community -->
+                  <a href="https://jaipurwellnesscommunity.vercel.app/" target="_blank" rel="noopener" class="w-[300px] sm:w-[380px] lg:w-[440px] shrink-0 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change p-gutter-md flex flex-col gap-gutter-md">
+                    <div class="relative h-44 sm:h-52 lg:h-56 w-full rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-3 flex items-center justify-center overflow-hidden">
+                      <div class="w-[78%] flex flex-col items-center -mt-2">
+                        <div class="w-full aspect-[16/10] rounded-t-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-md">
+                          <img src="./jaipur-wellness.jpg" alt="Jaipur Weight Loss Community on laptop" width="1024" height="581" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="w-[110%] h-1.5 rounded-b-full bg-[#757682]/60 dark:bg-[#8F909D]/60"></div>
+                      </div>
+                      <div class="absolute left-2.5 bottom-2.5 w-[33%] aspect-[3/4] rounded-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-lg">
+                        <img src="./jaipur-wellness.jpg" alt="Jaipur Weight Loss Community on tablet" width="1024" height="581" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+                      </div>
+                      <div class="absolute right-2.5 bottom-2.5 w-[19%] aspect-[9/18] rounded-lg border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-xl">
+                        <div class="mx-auto mt-0.5 mb-0.5 w-4 h-0.5 rounded-full bg-[#444651]"></div>
+                        <img src="./jaipur-wellness.jpg" alt="Jaipur Weight Loss Community on mobile" width="1024" height="581" loading="lazy" decoding="async" class="w-full h-full object-cover object-left-top">
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <div>
+                        <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Jaipur Weight Loss Community</p>
+                        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Laptop · Tablet · Mobile</p>
+                      </div>
+                      <span class="font-label text-label-md text-light-primary dark:text-dark-primary inline-flex items-center gap-0.5 shrink-0">Visit <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+                    </div>
+                  </a>
+
+                  <!-- Slide 4: Personal Developer Portfolio -->
+                  <a href="https://portfolio.guptayas.online/" target="_blank" rel="noopener" class="w-[300px] sm:w-[380px] lg:w-[440px] shrink-0 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change p-gutter-md flex flex-col gap-gutter-md">
+                    <div class="relative h-44 sm:h-52 lg:h-56 w-full rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-3 flex items-center justify-center overflow-hidden">
+                      <div class="w-[78%] flex flex-col items-center -mt-2">
+                        <div class="w-full aspect-[16/10] rounded-t-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-light-surface-container-lowest dark:bg-dark-surface p-2.5 flex flex-col justify-between shadow-md">
+                          <span class="font-mono text-[9px] text-light-primary dark:text-dark-primary">portfolio.guptayas.online</span>
+                          <div>
+                            <p class="font-headline text-label-lg text-light-on-surface dark:text-dark-on-surface">Yash Gupta</p>
+                            <p class="font-body text-[10px] text-light-on-surface-variant dark:text-dark-on-surface-variant">Full-Stack &amp; Cloud Engineer</p>
+                          </div>
+                        </div>
+                        <div class="w-[110%] h-1.5 rounded-b-full bg-[#757682]/60 dark:bg-[#8F909D]/60"></div>
+                      </div>
+                      <div class="absolute left-2.5 bottom-2.5 w-[33%] aspect-[3/4] rounded-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-light-surface-container-lowest dark:bg-dark-surface p-2 flex flex-col justify-between shadow-lg">
+                        <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" aria-hidden="true">terminal</span>
+                        <div>
+                          <p class="font-headline text-label-md text-light-on-surface dark:text-dark-on-surface leading-tight">Yash Gupta</p>
+                          <p class="font-body text-[9px] text-light-on-surface-variant dark:text-dark-on-surface-variant">Tablet view</p>
+                        </div>
+                      </div>
+                      <div class="absolute right-2.5 bottom-2.5 w-[19%] aspect-[9/18] rounded-lg border-[3px] border-[#1A1B20] dark:border-[#444651] bg-light-surface-container-lowest dark:bg-dark-surface p-1.5 flex flex-col justify-between shadow-xl">
+                        <div class="mx-auto w-4 h-0.5 rounded-full bg-[#444651]"></div>
+                        <span class="material-symbols-outlined text-title-sm text-light-primary dark:text-dark-primary mx-auto" aria-hidden="true">code</span>
+                        <span class="font-mono text-[7px] text-center text-light-on-surface-variant dark:text-dark-on-surface-variant">Mobile</span>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <div>
+                        <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Personal Developer Portfolio</p>
+                        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Laptop · Tablet · Mobile</p>
+                      </div>
+                      <span class="font-label text-label-md text-light-primary dark:text-dark-primary inline-flex items-center gap-0.5 shrink-0">Visit <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+                    </div>
+                  </a>
+
+                  <!-- Slide 5: KeepTripping -->
+                  <a href="https://keeptripping.com/" target="_blank" rel="noopener" class="w-[300px] sm:w-[380px] lg:w-[440px] shrink-0 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change p-gutter-md flex flex-col gap-gutter-md">
+                    <div class="relative h-44 sm:h-52 lg:h-56 w-full rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-3 flex items-center justify-center overflow-hidden">
+                      <div class="w-[78%] flex flex-col items-center -mt-2">
+                        <div class="w-full aspect-[16/10] rounded-t-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-md">
+                          <img src="./keeptripping.png" alt="KeepTripping on laptop" width="1440" height="860" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="w-[110%] h-1.5 rounded-b-full bg-[#757682]/60 dark:bg-[#8F909D]/60"></div>
+                      </div>
+                      <div class="absolute left-2.5 bottom-2.5 w-[33%] aspect-[3/4] rounded-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-lg">
+                        <img src="./keeptripping.png" alt="KeepTripping on tablet" width="1440" height="860" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+                      </div>
+                      <div class="absolute right-2.5 bottom-2.5 w-[19%] aspect-[9/18] rounded-lg border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-xl">
+                        <div class="mx-auto mt-0.5 mb-0.5 w-4 h-0.5 rounded-full bg-[#444651]"></div>
+                        <img src="./keeptripping.png" alt="KeepTripping on mobile" width="1440" height="860" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <div>
+                        <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">KeepTripping</p>
+                        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Laptop · Tablet · Mobile</p>
+                      </div>
+                      <span class="font-label text-label-md text-light-primary dark:text-dark-primary inline-flex items-center gap-0.5 shrink-0">Visit <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+                    </div>
+                  </a>
+
+                  <!-- Slide 6: Gomsa Sarees -->
+                  <a href="#contact" class="w-[300px] sm:w-[380px] lg:w-[440px] shrink-0 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change p-gutter-md flex flex-col gap-gutter-md">
+                    <div class="relative h-44 sm:h-52 lg:h-56 w-full rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-3 flex items-center justify-center overflow-hidden">
+                      <div class="w-[78%] flex flex-col items-center -mt-2">
+                        <div class="w-full aspect-[16/10] rounded-t-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-md">
+                          <img src="./gomsa-sarees.jpg" alt="Gomsa Sarees on laptop" width="1024" height="580" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="w-[110%] h-1.5 rounded-b-full bg-[#757682]/60 dark:bg-[#8F909D]/60"></div>
+                      </div>
+                      <div class="absolute left-2.5 bottom-2.5 w-[33%] aspect-[3/4] rounded-md border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-lg">
+                        <img src="./gomsa-sarees.jpg" alt="Gomsa Sarees on tablet" width="1024" height="580" loading="lazy" decoding="async" class="w-full h-full object-cover object-right-top">
+                      </div>
+                      <div class="absolute right-2.5 bottom-2.5 w-[19%] aspect-[9/18] rounded-lg border-[3px] border-[#1A1B20] dark:border-[#444651] bg-[#1A1B20] overflow-hidden shadow-xl">
+                        <div class="mx-auto mt-0.5 mb-0.5 w-4 h-0.5 rounded-full bg-[#444651]"></div>
+                        <img src="./gomsa-sarees.jpg" alt="Gomsa Sarees on mobile" width="1024" height="580" loading="lazy" decoding="async" class="w-full h-full object-cover object-left-top">
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <div>
+                        <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Gomsa Sarees</p>
+                        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Laptop · Tablet · Mobile</p>
+                      </div>
+                      <span class="font-label text-label-md text-light-primary dark:text-dark-primary inline-flex items-center gap-0.5 shrink-0">Enquire <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span></span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -1103,6 +1336,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           });
         });
       });
+
+      var marqueeViewport = document.getElementById('device-marquee-viewport');
+      var marqueeTrack = document.getElementById('device-marquee-track');
+      var marqueePrimary = document.getElementById('device-marquee-primary');
+      var marqueeToggle = document.getElementById('marquee-toggle');
+      var marqueeToggleIcon = document.getElementById('marquee-toggle-icon');
+      var marqueeToggleLabel = document.getElementById('marquee-toggle-label');
+      if (marqueeTrack && marqueePrimary) {
+        var clone = marqueePrimary.cloneNode(true);
+        clone.id = 'device-marquee-clone';
+        clone.setAttribute('aria-hidden', 'true');
+        clone.setAttribute('inert', '');
+        marqueeTrack.appendChild(clone);
+      }
+      if (marqueeToggle && marqueeViewport) {
+        marqueeToggle.addEventListener('click', function () {
+          var paused = marqueeViewport.classList.toggle('is-paused');
+          if (marqueeToggleIcon) marqueeToggleIcon.textContent = paused ? 'play_arrow' : 'pause';
+          if (marqueeToggleLabel) marqueeToggleLabel.textContent = paused ? 'Play' : 'Pause';
+        });
+      }
 
       var form = document.getElementById('quote-form');
       var status = document.getElementById('form-status');
