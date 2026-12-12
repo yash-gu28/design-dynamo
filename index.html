@@ -1,0 +1,1118 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Dynamo — Web Design, Development &amp; AI Agents | Jaipur</title>
+  <meta name="description" content="High-speed, SEO-ready websites paired with 24/7 AI chat and voice agents for hotels, clinics, coaches, and growing brands in Jaipur and beyond.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'royal-indigo': '#00236F',
+        'royal-indigo-hover': '#1E3A8A',
+        'whatsapp-emerald': '#15803D',
+        'on-whatsapp-emerald': '#FFFFFF',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE1FF',
+        'light-on-primary-container': '#00164E',
+        'light-secondary': '#15803D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C5FFCA',
+        'light-on-secondary-container': '#00210A',
+        'light-tertiary': '#7B2E18',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBD1',
+        'light-on-tertiary-container': '#3B0900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B20',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#DAD9E0',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3FA',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E9E7EE',
+        'light-surface-container-highest': '#E3E1E9',
+        'light-on-surface': '#1A1B20',
+        'light-surface-variant': '#E1E1EF',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'light-inverse-surface': '#2F3036',
+        'light-inverse-on-surface': '#F1F0F7',
+        'light-inverse-primary': '#B6C4FF',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#0A2A75',
+        'dark-primary-container': '#00236F',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#79DB8D',
+        'dark-on-secondary': '#003916',
+        'dark-secondary-container': '#005323',
+        'dark-on-secondary-container': '#C5FFCA',
+        'dark-tertiary': '#FFB5A1',
+        'dark-on-tertiary': '#5D1804',
+        'dark-tertiary-container': '#551201',
+        'dark-on-tertiary-container': '#FFDBD1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#121318',
+        'dark-surface-dim': '#121318',
+        'dark-surface-bright': '#38393E',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B20',
+        'dark-surface-container': '#1E1F25',
+        'dark-surface-container-high': '#292A2F',
+        'dark-surface-container-highest': '#34343A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-surface-variant': '#444651',
+        'dark-on-surface-variant': '#C5C5D3',
+        'dark-outline': '#8F909C',
+        'dark-outline-variant': '#444651',
+        'dark-inverse-surface': '#E3E1E9',
+        'dark-inverse-on-surface': '#2F3036',
+        'dark-inverse-primary': '#00236F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['38px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <script>
+    try {
+      if (localStorage.getItem('aravalli_theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface pb-28 lg:pb-24">
+
+    <!-- 1. Sticky Header / Navbar -->
+    <header class="sticky top-0 z-40 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl h-16 lg:h-20 flex items-center justify-between gap-gutter-sm lg:gap-gutter-lg">
+        <a href="#home" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-8 h-8 lg:w-9 lg:h-9 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center font-headline text-title-md lg:text-title-lg">D</span>
+          <span class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface leading-none">Design Dynamo</span>
+            <span data-design-text-token="label-md" class="hidden lg:inline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Jaipur · C-Scheme</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Home</a>
+          <a href="#work" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Work</a>
+          <a href="#services" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Services</a>
+          <a href="#process" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Process</a>
+          <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">About</a>
+          <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm lg:gap-gutter-md shrink-0">
+          <!-- COMPONENT: button-icon -->
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle color theme" class="inline-flex items-center justify-center w-9 h-9 lg:w-10 lg:h-10 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-highest transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md lg:text-title-lg" id="theme-icon" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden lg:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-royal-indigo-hover dark:hover:opacity-90 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Get a Free Quote</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" aria-label="Mobile Navigation" class="hidden lg:hidden px-page-margin pb-gutter-lg pt-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container border-b border-light-outline-variant dark:border-dark-outline-variant flex-col gap-gutter-sm">
+        <a href="#home" class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Home</a>
+        <a href="#work" class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Work</a>
+        <a href="#services" class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Services</a>
+        <a href="#process" class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Process</a>
+        <a href="#about" class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">About</a>
+        <a href="#contact" class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Contact</a>
+        <a href="#contact" class="mobile-nav-link mt-gutter-xs inline-flex items-center justify-center py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg">Get a Free Quote</a>
+      </nav>
+    </header>
+
+    <!-- 2. Referral & Free-Website Sale Banner -->
+    <div id="referral-banner" class="bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl py-gutter-md lg:py-2.5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-xs lg:gap-gutter-lg">
+        <div class="flex flex-col gap-0.5">
+          <div class="flex items-start lg:items-center justify-between lg:justify-start gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="hidden lg:inline-block material-symbols-outlined text-title-md" aria-hidden="true">loyalty</span>
+              <p data-design-text-token="label-md" class="font-label text-label-md">
+                Referral Rewards: Get 20% Off on 1st Referral, 50% Off on 2nd Referral — or Bring 3 Customers &amp; Get Your Website Free*!
+              </p>
+            </div>
+            <button id="dismiss-banner-mobile" type="button" aria-label="Dismiss referral banner" class="lg:hidden shrink-0 w-7 h-7 rounded-full inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm opacity-80">
+            *3-referral free website applies at the cost of hosting &amp; deployment; website is delivered once advance payment is received from referred clients. Discounts apply to build fees only—not domain, hosting, or deployment costs.
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-sm shrink-0 pt-gutter-xs lg:pt-0">
+          <a href="#contact" class="inline-flex items-center px-gutter-md py-1 lg:py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+            <span data-design-text-token="label-md">Claim Offer</span>
+          </a>
+          <button id="dismiss-banner" type="button" aria-label="Dismiss referral banner" class="hidden lg:inline-flex items-center justify-center w-8 h-8 rounded-full hover:bg-light-primary/10 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <main class="flex-1 flex flex-col">
+      <!-- 3. Hero Section (#home) -->
+      <section id="home" class="py-gutter-xl lg:py-section">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg items-start">
+            <!-- COMPONENT: chip-with-icon -->
+            <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-primary dark:text-dark-primary">
+              <span class="material-symbols-outlined text-label-md lg:text-label-lg" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Web Design, Development &amp; AI Agents · Jaipur</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+              We Build Websites That Bring You Customers.
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+              High-speed, SEO-ready websites paired with 24/7 AI chat and voice agents for hotels, clinics, coaches, and growing brands in Jaipur and beyond.
+            </p>
+
+            <div class="w-full sm:w-auto flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-gutter-sm lg:gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs lg:gap-gutter-sm px-gutter-xl py-3 lg:py-3.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-royal-indigo-hover dark:hover:opacity-90 transition-colors duration-state-change ease-state-change shadow-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Get a Free Quote</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#work" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 lg:py-3.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">See Our Work</span>
+              </a>
+            </div>
+
+            <div class="hidden sm:flex items-center gap-gutter-lg pt-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm"><span class="material-symbols-outlined text-label-lg text-light-primary dark:text-dark-primary" aria-hidden="true">verified</span>Custom code, zero templates</span>
+              <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm"><span class="material-symbols-outlined text-label-lg text-light-primary dark:text-dark-primary" aria-hidden="true">bolt</span>10–14 day starter launch</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="p-gutter-xs lg:p-gutter-sm rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant shadow-sm">
+              <div class="rounded-lg overflow-hidden bg-light-surface-container-low dark:bg-dark-surface-container-high">
+                <img src="./image.png" alt="Laptop and smartphone showcasing Design Dynamo responsive web design" width="1758" height="1316" fetchpriority="high" decoding="async" class="w-full h-auto object-cover object-center">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Proof Stats Bar -->
+      <section aria-label="Agency Metrics" class="bg-light-surface-container-low dark:bg-dark-surface-container-low border-y border-light-outline-variant dark:border-dark-outline-variant py-gutter-lg lg:py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg">
+          <div class="flex flex-col lg:gap-gutter-xs lg:border-r lg:border-light-outline-variant lg:dark:border-dark-outline-variant lg:pr-gutter-lg">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-md lg:text-mono-lg text-light-primary dark:text-dark-primary tabular-nums">45+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Websites Delivered</span>
+          </div>
+          <div class="flex flex-col lg:gap-gutter-xs lg:border-r lg:border-light-outline-variant lg:dark:border-dark-outline-variant lg:pr-gutter-lg">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-md lg:text-mono-lg text-light-primary dark:text-dark-primary tabular-nums">38+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Happy Clients</span>
+          </div>
+          <div class="flex flex-col lg:gap-gutter-xs lg:border-r lg:border-light-outline-variant lg:dark:border-dark-outline-variant lg:pr-gutter-lg">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-md lg:text-mono-lg text-light-primary dark:text-dark-primary tabular-nums">5+</span>
+            <span data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Years Experience</span>
+          </div>
+          <div class="flex flex-col lg:gap-gutter-xs">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-md lg:text-mono-lg text-light-primary dark:text-dark-primary tabular-nums">100%</span>
+            <span data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Mobile-Friendly &amp; SEO-Ready</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Technology & Infrastructure Partners -->
+      <section aria-label="Technology Partners" class="py-gutter-lg bg-light-surface-container-lowest dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-sm lg:gap-gutter-lg">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase tracking-wider">Trusted Cloud &amp; Commerce Stack</span>
+          <div class="grid grid-cols-3 lg:flex lg:items-center gap-gutter-sm lg:gap-gutter-xl lg:flex-wrap">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">AWS</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Hostinger</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Shopify</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Shiprocket</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Razorpay</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Cloudflare</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Services Grid (#services — 8 Services) -->
+      <section id="services" class="py-gutter-xl lg:py-section">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-lg lg:gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Services Built for Measurable Growth</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">From custom websites and Razorpay-ready storefronts to 24/7 AI chat and voice assistants.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md lg:text-title-lg" aria-hidden="true">design_services</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Website Design</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Bespoke, conversion-focused layouts tailored to your brand and customers.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md lg:text-title-lg" aria-hidden="true">code</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Website Development</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Clean React, Next.js, and modern HTML engineered for sub-second loads.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md lg:text-title-lg" aria-hidden="true">travel_explore</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">SEO &amp; Local Search</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Jaipur local schema, Google Business signals, and semantic structure to rank.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md lg:text-title-lg" aria-hidden="true">shopping_bag</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">E-commerce / Shopify</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">High-converting online stores with Razorpay, UPI checkout, and Shiprocket sync.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md lg:text-title-lg" aria-hidden="true">palette</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Branding &amp; UI Design</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Cohesive typography, color systems, and visual identity that earn instant trust.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md lg:text-title-lg" aria-hidden="true">cloud_done</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Hosting &amp; Maintenance</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Managed cloud hosting, SSL certificates, uptime monitoring, and automated backups.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md lg:text-title-lg" aria-hidden="true">smart_toy</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">AI Agents</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">24/7 WhatsApp and web chat agents that answer questions and capture qualified leads.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md lg:text-title-lg" aria-hidden="true">record_voice_over</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">AI Voice Agents</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Natural inbound and outbound voice assistants for appointment booking and follow-ups.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Mid-page CTA Strip -->
+          <div class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-md lg:gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Not sure which service fits your goals?</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Tell us about your business and we will recommend the leanest, highest-ROI build.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm lg:gap-gutter-md shrink-0">
+              <a href="https://wa.me/919829045120" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-whatsapp-emerald text-on-whatsapp-emerald font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Ask on WhatsApp</span>
+              </a>
+              <a href="#contact" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-royal-indigo-hover dark:hover:opacity-90 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Get Guidance</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Selected Work (#work — 6 Portfolio Projects) -->
+      <section id="work" class="py-gutter-xl lg:py-section bg-light-surface-container-low dark:bg-dark-surface-container-low border-y border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-lg lg:gap-gutter-xl">
+          <div class="flex items-end justify-between gap-gutter-lg flex-wrap">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">Stores We've Built &amp; Transformed</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">Live websites built for hospitality, clinics, coaches, travel, and handloom commerce.</p>
+            </div>
+
+            <!-- Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-xs lg:gap-gutter-sm" role="group" aria-label="Filter portfolio by category">
+              <button type="button" data-filter="all" aria-pressed="true" class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md lg:text-label-lg transition-colors duration-state-change">All</button>
+              <button type="button" data-filter="hospitality" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change">Hospitality</button>
+              <button type="button" data-filter="healthcare" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change">Healthcare</button>
+              <button type="button" data-filter="coaching" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change">Coaching</button>
+              <button type="button" data-filter="portfolio" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change">Portfolio</button>
+              <button type="button" data-filter="travel" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change">Travel</button>
+              <button type="button" data-filter="ecommerce" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change">E-commerce</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md lg:gap-gutter-lg items-stretch" id="portfolio-grid">
+            <!-- 1. Raj Rajeshwari Haveli -->
+            <a href="https://www.rajrajeshwarihaveli.com/" target="_blank" rel="noopener" data-category="hospitality" class="portfolio-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container dark:bg-dark-surface-container-high">
+                <img src="./rajrajeshwari-haveli.jpg" alt="Raj Rajeshwari Haveli heritage hotel courtyard in Jaipur" width="1024" height="582" loading="lazy" decoding="async" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Raj Rajeshwari Haveli</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Heritage Hotel · Jaipur</p>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-sm inline-flex items-center gap-gutter-xs">Visit Live Site <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+              </div>
+            </a>
+
+            <!-- 2. Park Dental Multispeciality Clinic -->
+            <a href="https://park-dental-multispeciality-clinic.vercel.app/" target="_blank" rel="noopener" data-category="healthcare" class="portfolio-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container dark:bg-dark-surface-container-high">
+                <img src="./park-dental.jpg" alt="Park Dental Multispeciality Clinic website screenshot" width="1024" height="610" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+              </div>
+              <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Park Dental Multispeciality Clinic</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Healthcare · Dental Clinic</p>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-sm inline-flex items-center gap-gutter-xs">Visit Live Site <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+              </div>
+            </a>
+
+            <!-- 3. Jaipur Weight Loss Community -->
+            <a href="https://jaipurwellnesscommunity.vercel.app/" target="_blank" rel="noopener" data-category="coaching" class="portfolio-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container dark:bg-dark-surface-container-high">
+                <img src="./jaipur-wellness.jpg" alt="Jaipur Weight Loss Community website screenshot" width="1024" height="581" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+              </div>
+              <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Jaipur Weight Loss Community</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Wellness Coach · Jaipur</p>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-sm inline-flex items-center gap-gutter-xs">Visit Live Site <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+              </div>
+            </a>
+
+            <!-- 4. Personal Developer Portfolio -->
+            <a href="https://portfolio.guptayas.online/" target="_blank" rel="noopener" data-category="portfolio" class="portfolio-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="aspect-video w-full p-gutter-md bg-light-surface-container dark:bg-dark-surface-container-high flex flex-col justify-between border-b border-light-outline-variant dark:border-dark-outline-variant">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant dark:bg-dark-outline"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant dark:bg-dark-outline"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant dark:bg-dark-outline"></span>
+                  </div>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">portfolio.guptayas.online</span>
+                </div>
+                <div class="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface p-gutter-md border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <div>
+                    <p data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Yash Gupta</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Cloud &amp; full-stack engineering</p>
+                  </div>
+                  <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">terminal</span>
+                </div>
+              </div>
+              <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Personal Developer Portfolio</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Personal Brand · Full-Stack</p>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-sm inline-flex items-center gap-gutter-xs">Visit Live Site <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+              </div>
+            </a>
+
+            <!-- 5. KeepTripping -->
+            <a href="https://keeptripping.com/" target="_blank" rel="noopener" data-category="travel" class="portfolio-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container dark:bg-dark-surface-container-high">
+                <img src="./keeptripping.png" alt="KeepTripping curated luxury travel in India" width="1440" height="860" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+              </div>
+              <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">KeepTripping</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Luxury Travel · India</p>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-sm inline-flex items-center gap-gutter-xs">Visit Live Site <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span></span>
+              </div>
+            </a>
+
+            <!-- 6. Gomsa Sarees -->
+            <a href="#contact" data-category="ecommerce" class="portfolio-card h-full flex flex-col overflow-hidden rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="aspect-video w-full overflow-hidden bg-light-surface-container dark:bg-dark-surface-container-high">
+                <img src="./gomsa-sarees.jpg" alt="Gomsa Sarees handloom e-commerce collection" width="1024" height="580" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+              </div>
+              <div class="p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">Gomsa Sarees</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Handloom Sarees · E-commerce</p>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-sm inline-flex items-center gap-gutter-xs">Enquire Now <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Why Choose Us + 9. 4-Step Process (#process) -->
+      <section id="process" class="py-gutter-xl lg:py-section">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <!-- Why Choose Us (5 Trust Pillars) -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md lg:gap-gutter-lg">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">Why Jaipur Brands Choose Us</h2>
+            <ul class="flex flex-col gap-gutter-sm lg:gap-gutter-md">
+              <li class="flex items-start gap-gutter-sm lg:gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md lg:text-title-lg pt-0.5" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Custom design, no templates — built around your customer journey</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm lg:gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md lg:text-title-lg pt-0.5" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Fast loading &amp; mobile-first (95+ Core Web Vitals on Indian 4G/5G)</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm lg:gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md lg:text-title-lg pt-0.5" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">SEO built in from day one with clean Google schema</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm lg:gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md lg:text-title-lg pt-0.5" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Transparent pricing &amp; on-time delivery</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm lg:gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md lg:text-title-lg pt-0.5" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">Dedicated support after launch with direct WhatsApp access</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 4-Step Process -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md lg:gap-gutter-lg">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">Our 4-Step Process</h2>
+            <div class="grid grid-cols-2 gap-gutter-sm lg:gap-gutter-md items-stretch">
+              <div class="p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">STEP 1</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">1. Discover</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">We map your audience, competitors in Jaipur, and conversion goals.</p>
+              </div>
+              <div class="p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">STEP 2</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">2. Design</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Interactive wireframes and high-fidelity UI tailored to your brand.</p>
+              </div>
+              <div class="p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">STEP 3</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">3. Build</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Production code, WhatsApp &amp; AI agent setup, and Core Web Vitals tuning.</p>
+              </div>
+              <div class="p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">STEP 4</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">4. Launch &amp; Grow</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">SSL deployment, Google Search Console indexing, and ongoing WhatsApp support.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. Industries Served -->
+      <section class="py-gutter-lg lg:py-gutter-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border-y border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-md lg:gap-gutter-lg">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Industries We Serve</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-sm lg:gap-gutter-md">
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-row lg:flex-col items-center lg:items-start gap-gutter-sm lg:gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">hotel</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Hotels &amp; Hospitality</span>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-row lg:flex-col items-center lg:items-start gap-gutter-sm lg:gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">stethoscope</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Clinics &amp; Doctors</span>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-row lg:flex-col items-center lg:items-start gap-gutter-sm lg:gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">psychology</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Coaches &amp; Consultants</span>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-row lg:flex-col items-center lg:items-start gap-gutter-sm lg:gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">storefront</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Fashion &amp; E-commerce</span>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-row lg:flex-col items-center lg:items-start gap-gutter-sm lg:gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">rocket_launch</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Startups</span>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-row lg:flex-col items-center lg:items-start gap-gutter-sm lg:gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">person</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Personal Brands</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. Client Reviews / Testimonials -->
+      <section class="py-gutter-xl lg:py-section">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-md lg:gap-gutter-xl">
+          <div class="flex items-center justify-between gap-gutter-sm lg:gap-gutter-lg flex-wrap">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">Client Reviews</h2>
+            <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-1 lg:py-1.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+              <span class="material-symbols-outlined text-label-md lg:text-label-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-md lg:text-label-lg">Rated 5★ on Google</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md lg:gap-gutter-lg items-stretch">
+            <article class="h-full p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between gap-gutter-sm lg:gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-0.5 text-light-primary dark:text-dark-primary" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  “Design Dynamo captured the heritage feel of our Jaipur property while making direct room enquiries effortless on mobile.”
+                </p>
+              </div>
+              <div class="pt-gutter-sm lg:pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Vikram Rathore</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Raj Rajeshwari Haveli, Jaipur</p>
+              </div>
+            </article>
+
+            <article class="h-full p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between gap-gutter-sm lg:gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-0.5 text-light-primary dark:text-dark-primary" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  “Our dental clinic site loads instantly and patients now book appointments directly via WhatsApp without calling reception.”
+                </p>
+              </div>
+              <div class="pt-gutter-sm lg:pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Dr. Ananya Mehta</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Park Dental Multispeciality Clinic</p>
+              </div>
+            </article>
+
+            <article class="h-full p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between gap-gutter-sm lg:gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-0.5 text-light-primary dark:text-dark-primary" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+                  “Clean design, clear pricing, and Yash delivered ahead of schedule. Our coaching leads doubled in the first month.”
+                </p>
+              </div>
+              <div class="pt-gutter-sm lg:pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Ritu Sharma</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Jaipur Weight Loss Community</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. Pricing Packages -->
+      <section id="pricing" class="py-gutter-xl lg:py-section bg-light-surface-container-low dark:bg-dark-surface-container-low border-y border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-md lg:gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">Transparent Pricing Packages</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">Clear starting prices with no hidden agency retainers.</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md lg:gap-gutter-lg items-stretch">
+            <!-- Starter -->
+            <article class="h-full flex flex-col justify-between gap-gutter-md lg:gap-gutter-lg p-gutter-lg lg:p-gutter-xl rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-md">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Starter</h3>
+                <div class="flex items-baseline gap-gutter-xs pb-gutter-sm lg:pb-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-md lg:text-mono-lg text-light-primary dark:text-dark-primary tabular-nums">₹2,499</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">starting</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm text-body-sm lg:text-body-md text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check</span>1–3 page responsive site</li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm lg:text-body-md text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check</span>WhatsApp &amp; enquiry form integration</li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm lg:text-body-md text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check</span>Basic on-page SEO &amp; SSL</li>
+                </ul>
+              </div>
+              <a href="#contact" class="inline-flex items-center justify-center w-full py-2.5 lg:py-3 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-primary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change">Choose Starter</a>
+            </article>
+
+            <!-- Business (Most Popular) -->
+            <article class="h-full flex flex-col justify-between gap-gutter-md lg:gap-gutter-lg p-gutter-lg lg:p-gutter-xl rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border-2 border-light-primary dark:border-dark-primary shadow-md">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Business</h3>
+                  <span data-design-text-token="label-md" class="px-gutter-sm lg:px-gutter-md py-0.5 lg:py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-md">Most Popular</span>
+                </div>
+                <div class="flex items-baseline gap-gutter-xs pb-gutter-sm lg:pb-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-md lg:text-mono-lg text-light-primary dark:text-dark-primary tabular-nums">₹9,999</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">starting</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm text-body-sm lg:text-body-md text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check</span>Up to 8 bespoke pages</li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm lg:text-body-md text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check</span>Full local Jaipur SEO &amp; Google schema</li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm lg:text-body-md text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check</span>Speed optimization &amp; 30-day support</li>
+                </ul>
+              </div>
+              <a href="#contact" class="inline-flex items-center justify-center w-full py-2.5 lg:py-3 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-royal-indigo-hover dark:hover:opacity-90 transition-colors duration-state-change">Choose Business</a>
+            </article>
+
+            <!-- Premium -->
+            <article class="h-full flex flex-col justify-between gap-gutter-md lg:gap-gutter-lg p-gutter-lg lg:p-gutter-xl rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-md">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface">Premium</h3>
+                <div class="flex items-baseline gap-gutter-xs pb-gutter-sm lg:pb-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-md lg:text-mono-lg text-light-primary dark:text-dark-primary tabular-nums">₹24,999</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">starting</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-xs">
+                  <li class="flex items-center gap-gutter-sm text-body-sm lg:text-body-md text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check</span>Custom Shopify or full-stack web app</li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm lg:text-body-md text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check</span>Booking engine / payment gateway setup</li>
+                  <li class="flex items-center gap-gutter-sm text-body-sm lg:text-body-md text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-title-md" aria-hidden="true">check</span>90-day priority cloud maintenance</li>
+                </ul>
+              </div>
+              <a href="#contact" class="inline-flex items-center justify-center w-full py-2.5 lg:py-3 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-primary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change">Choose Premium</a>
+            </article>
+          </div>
+
+          <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            Referral Savings: Reduce build fees by 20% on your 1st referral, 50% on your 2nd referral, or get your website free* with 3 advance-paying referrals (excluding domain, hosting, and deployment costs).
+          </p>
+        </div>
+      </section>
+
+      <!-- 13. FAQ Accordion -->
+      <section class="py-gutter-xl lg:py-section">
+        <div class="max-w-4xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-md lg:gap-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">Frequently Asked Questions</h2>
+
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+            <details class="group rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md lg:p-gutter-lg" open>
+              <summary class="flex items-center justify-between gap-gutter-sm lg:gap-gutter-md cursor-pointer list-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">How long does it take to build my website?</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-sm lg:pt-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Starter websites are delivered in 10–14 days. Business and custom E-commerce builds typically take 2–4 weeks from discovery to launch.</p>
+              </div>
+            </details>
+
+            <details class="group rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md lg:p-gutter-lg">
+              <summary class="flex items-center justify-between gap-gutter-sm lg:gap-gutter-md cursor-pointer list-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">How does pricing work?</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-sm lg:pt-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Starter builds begin at ₹2,499, Business sites at ₹9,999, and Premium web apps or Shopify stores at ₹24,999. You receive a fixed quote before we start.</p>
+              </div>
+            </details>
+
+            <details class="group rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md lg:p-gutter-lg">
+              <summary class="flex items-center justify-between gap-gutter-sm lg:gap-gutter-md cursor-pointer list-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Is SEO included with every website?</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-sm lg:pt-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Yes. Every build includes clean semantic HTML, mobile-first speed tuning, meta tags, and sitemap setup; Business and Premium tiers add full local Jaipur schema.</p>
+              </div>
+            </details>
+
+            <details class="group rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md lg:p-gutter-lg">
+              <summary class="flex items-center justify-between gap-gutter-sm lg:gap-gutter-md cursor-pointer list-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Do I own my domain and hosting?</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-sm lg:pt-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">100%. Your domain, cloud hosting account, and source code remain registered in your name with zero lock-in.</p>
+              </div>
+            </details>
+
+            <details class="group rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md lg:p-gutter-lg">
+              <summary class="flex items-center justify-between gap-gutter-sm lg:gap-gutter-md cursor-pointer list-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">How does the referral &amp; free website offer work?</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-sm lg:pt-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Get 20% off your build fee on your 1st referral, 50% off on your 2nd, and a free website* when 3 referred clients pay their advance. Discounts apply to build fees only—not domain, hosting, or deployment costs.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 14. About the Founder (#about) -->
+      <section id="about" class="py-gutter-xl lg:py-section bg-light-surface-container-low dark:bg-dark-surface-container-low border-y border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-md lg:gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="w-full aspect-[1334/750] rounded-lg lg:rounded-xl overflow-hidden bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+              <img src="./founder.png" alt="Yash Gupta, Founder and Lead Engineer at Design Dynamo" width="1334" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover object-center">
+            </div>
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-gutter-xs lg:gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary">FOUNDER &amp; LEAD ENGINEER</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">Yash Gupta</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose">
+              Full-stack developer and cloud engineer who builds fast, secure, results-driven websites for ambitious brands in Jaipur and beyond.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-sm lg:gap-gutter-md pt-gutter-sm">
+              <a href="https://portfolio.guptayas.online/" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs px-gutter-md lg:px-gutter-lg py-2 lg:py-2.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-md lg:text-label-lg hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <span>Portfolio</span>
+                <span class="material-symbols-outlined text-label-md lg:text-label-lg" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs px-gutter-md lg:px-gutter-lg py-2 lg:py-2.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-md lg:text-label-lg hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <span>LinkedIn</span>
+                <span class="material-symbols-outlined text-label-md lg:text-label-lg" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs px-gutter-md lg:px-gutter-lg py-2 lg:py-2.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-md lg:text-label-lg hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+                <span>GitHub</span>
+                <span class="material-symbols-outlined text-label-md lg:text-label-lg" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 15. Final Dark CTA Band -->
+      <section class="py-gutter-xl lg:py-section bg-dark-surface text-dark-on-surface">
+        <div class="max-w-5xl mx-auto px-page-margin lg:px-gutter-xl text-center flex flex-col items-center gap-gutter-md lg:gap-gutter-lg">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface text-balance">
+            Ready to step in? Let&#39;s build your website.
+          </h2>
+          <div class="w-full sm:w-auto flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-gutter-sm lg:gap-gutter-md">
+            <a href="#contact" class="inline-flex items-center justify-center px-gutter-xl py-3 lg:py-3.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span data-design-text-token="label-lg">Start Your Project</span>
+            </a>
+            <a href="https://wa.me/919829045120" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 lg:py-3.5 rounded-full bg-whatsapp-emerald text-on-whatsapp-emerald font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">WhatsApp Us</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 16. Contact Section (#contact) -->
+      <section id="contact" class="py-gutter-xl lg:py-section">
+        <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-xs lg:gap-gutter-lg">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">Get a Free Quote</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-sm lg:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Share your goals and we will reply within a few hours with a clear timeline and fixed estimate.
+            </p>
+            <div class="flex flex-col gap-gutter-sm lg:gap-gutter-md pt-gutter-sm">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">C-Scheme, Jaipur, Rajasthan</span>
+              </div>
+              <a href="mailto:hello@designdynamo.in" class="flex items-center gap-gutter-md text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">mail</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">hello@designdynamo.in</span>
+              </a>
+              <a href="https://wa.me/919829045120" target="_blank" rel="noopener" class="flex items-center gap-gutter-md text-light-on-surface dark:text-dark-on-surface hover:text-whatsapp-emerald transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-whatsapp-emerald" aria-hidden="true">call</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">+91 98290 45120</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="quote-form" class="p-gutter-lg lg:p-gutter-xl rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Name</span>
+                  <input type="text" name="name" required placeholder="Your full name" class="w-full rounded bg-light-surface dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-2 lg:py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Phone / WhatsApp</span>
+                  <input type="tel" name="phone" required placeholder="+91 98290 45120" class="w-full rounded bg-light-surface dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-2 lg:py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary">
+                </label>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Email</span>
+                  <input type="email" name="email" required placeholder="you@company.in" class="w-full rounded bg-light-surface dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-2 lg:py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Business Type</span>
+                  <select name="business" class="w-full rounded bg-light-surface dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-2 lg:py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary">
+                    <option value="Hotel / Hospitality">Hotel / Hospitality</option>
+                    <option value="Clinic / Healthcare">Clinic / Healthcare</option>
+                    <option value="Coach / Consultant">Coach / Consultant</option>
+                    <option value="Fashion / E-commerce">Fashion / E-commerce</option>
+                    <option value="Startup / Personal Brand">Startup / Personal Brand</option>
+                  </select>
+                </label>
+              </div>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Message</span>
+                <textarea name="message" rows="3" placeholder="Tell us about your website, timeline, or AI agent needs..." class="w-full rounded bg-light-surface dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-2 lg:py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary"></textarea>
+              </label>
+              <button type="submit" class="inline-flex items-center justify-center px-gutter-xl py-3 lg:py-3.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-royal-indigo-hover dark:hover:opacity-90 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Request Free Quote</span>
+              </button>
+              <p id="form-status" class="hidden font-body text-body-sm text-whatsapp-emerald">Thank you! We received your request and will reach out on WhatsApp shortly.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 17. Footer -->
+    <footer class="bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg lg:gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Design Dynamo</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Web Design, Development &amp; AI Agents · C-Scheme, Jaipur, Rajasthan</p>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Quick Links</span>
+          <a href="#work" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Selected Work</a>
+          <a href="#process" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Process</a>
+          <a href="#pricing" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Pricing</a>
+          <a href="#about" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">About Yash Gupta</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Services</span>
+          <a href="#services" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Website Design &amp; Dev</a>
+          <a href="#services" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">E-commerce &amp; Shopify</a>
+          <a href="#services" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">AI Chat &amp; Voice Agents</a>
+          <a href="#services" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Local Jaipur SEO</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Connect</span>
+          <a href="https://wa.me/919829045120" target="_blank" rel="noopener" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-whatsapp-emerald">WhatsApp (+91 98290 45120)</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">LinkedIn</a>
+          <a href="mailto:hello@designdynamo.in" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">hello@designdynamo.in</a>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant pt-gutter-sm">© 2026 Design Dynamo</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Mobile) -->
+    <a href="https://wa.me/919829045120" target="_blank" rel="noopener" aria-label="WhatsApp" class="lg:hidden fixed bottom-20 right-4 z-40 w-12 h-12 rounded-full bg-whatsapp-emerald text-on-whatsapp-emerald shadow-lg inline-flex items-center justify-center">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+    </a>
+
+    <!-- Fixed Bottom 3-Button Action Bar (Mobile) -->
+    <nav aria-label="Quick Actions" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest dark:bg-dark-surface-container border-t border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-sm grid grid-cols-3 gap-gutter-sm">
+      <a href="tel:+919829045120" class="py-2.5 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-md inline-flex items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+        <span>Call</span>
+      </a>
+      <a href="https://wa.me/919829045120" target="_blank" rel="noopener" class="py-2.5 rounded-full bg-whatsapp-emerald text-on-whatsapp-emerald font-label text-label-md inline-flex items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+        <span>WhatsApp</span>
+      </a>
+      <a href="#contact" class="py-2.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md inline-flex items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+        <span>Quote</span>
+      </a>
+    </nav>
+
+    <!-- Floating WhatsApp Button (Desktop) -->
+    <a href="https://wa.me/919829045120" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="hidden lg:inline-flex fixed bottom-6 right-6 z-40 items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-whatsapp-emerald text-on-whatsapp-emerald shadow-lg hover:opacity-90 transition-opacity duration-state-change">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-lg" class="font-label text-label-lg">WhatsApp</span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      var themeToggle = document.getElementById('theme-toggle');
+      var themeIcon = document.getElementById('theme-icon');
+      function syncIcon() {
+        var isDark = document.documentElement.classList.contains('dark');
+        themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+      }
+      syncIcon();
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+          document.documentElement.classList.toggle('dark');
+          var isDark = document.documentElement.classList.contains('dark');
+          try {
+            localStorage.setItem('aravalli_theme', isDark ? 'dark' : 'light');
+          } catch (e) {}
+          syncIcon();
+        });
+      }
+
+      var menuToggle = document.getElementById('menu-toggle');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (menuToggle && mobileNav) {
+        menuToggle.addEventListener('click', function () {
+          var isHidden = mobileNav.classList.contains('hidden');
+          if (isHidden) {
+            mobileNav.classList.remove('hidden');
+            mobileNav.classList.add('flex');
+            menuToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileNav.classList.add('hidden');
+            mobileNav.classList.remove('flex');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileNav.classList.add('hidden');
+            mobileNav.classList.remove('flex');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var banner = document.getElementById('referral-banner');
+      var dismissBtn = document.getElementById('dismiss-banner');
+      var dismissBtnMobile = document.getElementById('dismiss-banner-mobile');
+      function hideBanner() {
+        if (banner) banner.classList.add('hidden');
+      }
+      if (dismissBtn) dismissBtn.addEventListener('click', hideBanner);
+      if (dismissBtnMobile) dismissBtnMobile.addEventListener('click', hideBanner);
+
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.portfolio-card');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              c.className = 'filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md lg:text-label-lg transition-colors duration-state-change';
+            } else {
+              c.className = 'filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change';
+            }
+          });
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      var form = document.getElementById('quote-form');
+      var status = document.getElementById('form-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+</body></html>
