@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
   <title>Design Dynamo — Web Design, Development &amp; AI Agents | Jaipur</title>
   <meta name="description"
     content="High-speed, SEO-ready websites paired with 24/7 AI chat and voice agents for hotels, clinics, coaches, and growing brands in Jaipur and beyond.">
@@ -159,6 +160,10 @@
     href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
     rel="stylesheet">
   <style>
+    :root {
+      color-scheme: light dark;
+    }
+
     .material-symbols-outlined,
     .material-symbols-rounded,
     .material-symbols-sharp,
@@ -227,6 +232,7 @@
     try {
       if (localStorage.getItem('aravalli_theme') === 'dark') {
         document.documentElement.classList.add('dark');
+        document.documentElement.style.colorScheme = 'dark';
       }
     } catch (e) { }
   </script>
@@ -262,6 +268,8 @@
             class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Work</a>
           <a href="#services" data-design-text-token="label-lg"
             class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Services</a>
+          <a href="/services/whatsapp-winback" data-design-text-token="label-lg"
+            class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Restaurants</a>
           <a href="#process" data-design-text-token="label-lg"
             class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Process</a>
           <a href="#about" data-design-text-token="label-lg"
@@ -303,6 +311,9 @@
           class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Work</a>
         <a href="#services"
           class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Services</a>
+        <a href="/services/whatsapp-winback"
+          class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Restaurants
+          · WhatsApp Win-Back</a>
         <a href="#process"
           class="mobile-nav-link py-2 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Process</a>
         <a href="#about"
@@ -376,8 +387,8 @@
 
             <p data-design-text-token="body-lg"
               class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
-              High-speed, SEO-ready websites paired with 24/7 AI chat and voice agents for hotels, clinics, coaches, and
-              growing brands in Jaipur and beyond.
+              High-speed, SEO-ready websites paired with WhatsApp automation and 24/7 AI chat and voice agents for
+              hotels, restaurants, clinics, coaches, and growing brands in Jaipur and beyond.
             </p>
 
             <div
@@ -487,7 +498,7 @@
         </div>
       </section>
 
-      <!-- 6. Services Grid (#services — 8 Services) -->
+      <!-- 6. Services Grid (#services — 9 Services) -->
       <section id="services" class="py-gutter-xl lg:py-section">
         <div class="max-w-7xl mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-lg lg:gap-gutter-xl">
           <div class="flex flex-col gap-gutter-sm max-w-2xl">
@@ -496,10 +507,11 @@
               Services Built for Measurable Growth</h2>
             <p data-design-text-token="body-lg"
               class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
-              From custom websites and Razorpay-ready storefronts to 24/7 AI chat and voice assistants.</p>
+              From custom websites and Razorpay-ready storefronts to WhatsApp customer win-back automation and 24/7 AI
+              assistants.</p>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg items-stretch">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md lg:gap-gutter-lg items-stretch">
             <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
               class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
               <div
@@ -633,6 +645,34 @@
                   Natural inbound and outbound voice assistants for appointment booking and follow-ups.</p>
               </div>
             </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full flex flex-row lg:flex-col items-start gap-gutter-md p-gutter-md lg:p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-primary/40 dark:border-dark-primary/40 hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div
+                class="w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md lg:text-title-lg"
+                  aria-hidden="true">restaurant</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs lg:gap-gutter-sm flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span
+                    class="self-start px-2 py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">Recurring
+                    · Monthly</span>
+                  <h3 data-design-text-token="title-lg"
+                    class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                    WhatsApp Customer Win-Back for Restaurants</h3>
+                  <p data-design-text-token="body-md"
+                    class="font-body text-body-sm lg:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Automatically message guests who haven&#39;t visited in 30 days with a personal offer, and track who
+                    comes back.</p>
+                </div>
+                <a href="/services/whatsapp-winback"
+                  class="font-label text-label-md text-light-primary dark:text-dark-primary pt-gutter-xs inline-flex items-center gap-gutter-xs hover:underline">
+                  <span>Learn more</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
           </div>
 
           <!-- Mid-page CTA Strip -->
@@ -695,6 +735,8 @@
                 class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change">Events</button>
               <button type="button" data-filter="ecommerce" aria-pressed="false"
                 class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change">E-commerce</button>
+              <button type="button" data-filter="restaurants" aria-pressed="false"
+                class="filter-chip inline-flex items-center px-gutter-md py-1.5 lg:py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md lg:text-label-lg transition-colors duration-state-change">Restaurants</button>
             </div>
           </div>
 
@@ -846,6 +888,32 @@
                   Live Site <span class="material-symbols-outlined text-label-lg"
                     aria-hidden="true">arrow_outward</span></span>
               </div>
+            </a>
+
+            <!-- Restaurant Pilot Case Study Slot (Real results added after pilot) -->
+            <a href="/services/whatsapp-winback" data-category="restaurants"
+              class="portfolio-card md:col-span-2 lg:col-span-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-dashed border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <div class="flex items-start gap-gutter-md">
+                <div
+                  class="w-10 h-10 shrink-0 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-secondary dark:text-dark-secondary">Restaurants ·
+                    Pilot Results Slot</span>
+                  <h3 data-design-text-token="title-lg"
+                    class="font-title text-title-md lg:text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                    WhatsApp Customer Win-Back Pilot Case Study</h3>
+                  <p data-design-text-token="body-sm"
+                    class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Verified redemption and return-visit metrics will be published here once our Jaipur restaurant pilot
+                    wraps.</p>
+                </div>
+              </div>
+              <span data-design-text-token="label-md"
+                class="font-label text-label-md text-light-primary dark:text-dark-primary inline-flex items-center gap-gutter-xs shrink-0">View
+                Restaurant Service <span class="material-symbols-outlined text-label-lg"
+                  aria-hidden="true">arrow_forward</span></span>
             </a>
           </div>
 
@@ -1471,7 +1539,9 @@
               Transparent Pricing Packages</h2>
             <p data-design-text-token="body-lg"
               class="font-body text-body-md lg:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">
-              Clear starting prices with no hidden agency retainers.</p>
+              Clear starting prices for one-time website builds—or see our <a href="/services/whatsapp-winback#pricing"
+                class="underline text-light-primary dark:text-dark-primary">recurring monthly WhatsApp win-back
+                plan</a> for restaurants.</p>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md lg:gap-gutter-lg items-stretch">
@@ -1842,6 +1912,7 @@
                   <select name="business"
                     class="w-full rounded bg-light-surface dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-2 lg:py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary">
                     <option value="Hotel / Hospitality">Hotel / Hospitality</option>
+                    <option value="Restaurant / Cafe">Restaurant / Cafe</option>
                     <option value="Clinic / Healthcare">Clinic / Healthcare</option>
                     <option value="Coach / Consultant">Coach / Consultant</option>
                     <option value="Fashion / E-commerce">Fashion / E-commerce</option>
@@ -1890,6 +1961,12 @@
             class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Process</a>
           <a href="#pricing"
             class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Pricing</a>
+          <a href="/services/whatsapp-winback"
+            class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">For
+            Restaurants</a>
+          <a href="/privacy"
+            class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Privacy
+            Policy</a>
           <a href="#about"
             class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">About
             Yash Gupta</a>
@@ -1906,6 +1983,9 @@
           <a href="#services"
             class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">AI
             Chat &amp; Voice Agents</a>
+          <a href="/services/whatsapp-winback"
+            class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">WhatsApp
+            Win-Back (Restaurants)</a>
           <a href="#services"
             class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">Local
             Jaipur SEO</a>
@@ -1974,6 +2054,7 @@
       function syncIcon() {
         var isDark = document.documentElement.classList.contains('dark');
         themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
       }
       syncIcon();
       if (themeToggle) {
