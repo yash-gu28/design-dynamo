@@ -178,6 +178,16 @@
         transition-behavior: allow-discrete;
       }
     }
+
+    .wa-chat-wallpaper {
+      background-color: #EFEAE2;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' fill='none' stroke='%23000000' stroke-opacity='0.045' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 24c0-4 3-7 7-7s7 3 7 7-3 7-7 7h-7v-7z'/%3E%3Ccircle cx='66' cy='22' r='6'/%3E%3Cpath d='M94 18l8 8m0-8l-8 8'/%3E%3Cpath d='M22 68c4-5 12-5 16 0-4 5-12 5-16 0z'/%3E%3Cpath d='M62 60h12v10H62z'/%3E%3Cpath d='M96 58a7 7 0 1 1-5 12l-3 1 1-3a7 7 0 0 1 7-10z'/%3E%3Cpath d='M24 98l5-10 5 10z'/%3E%3Ccircle cx='68' cy='96' r='5'/%3E%3Cpath d='M92 98c2-4 8-4 10 0'/%3E%3C/svg%3E");
+    }
+
+    .dark .wa-chat-wallpaper {
+      background-color: #0B141A;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' fill='none' stroke='%23FFFFFF' stroke-opacity='0.04' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 24c0-4 3-7 7-7s7 3 7 7-3 7-7 7h-7v-7z'/%3E%3Ccircle cx='66' cy='22' r='6'/%3E%3Cpath d='M94 18l8 8m0-8l-8 8'/%3E%3Cpath d='M22 68c4-5 12-5 16 0-4 5-12 5-16 0z'/%3E%3Cpath d='M62 60h12v10H62z'/%3E%3Cpath d='M96 58a7 7 0 1 1-5 12l-3 1 1-3a7 7 0 0 1 7-10z'/%3E%3Cpath d='M24 98l5-10 5 10z'/%3E%3Ccircle cx='68' cy='96' r='5'/%3E%3Cpath d='M92 98c2-4 8-4 10 0'/%3E%3C/svg%3E");
+    }
   </style>
   <script>
     try {
@@ -590,8 +600,11 @@
                 class="h-full rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-whatsapp/40 hover:border-whatsapp p-gutter-md shadow-sm flex flex-col gap-gutter-sm transition-colors duration-state-change">
                 <div class="flex items-center gap-gutter-sm">
                   <span
-                    class="w-9 h-9 rounded-md bg-whatsapp-soft text-on-whatsapp-soft flex items-center justify-center shrink-0">
-                    <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+                    class="w-9 h-9 rounded-md bg-whatsapp text-on-whatsapp flex items-center justify-center shrink-0">
+                    <svg viewBox="0 0 16 16" class="w-5 h-5 fill-current" aria-hidden="true">
+                      <path
+                        d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
+                    </svg>
                   </span>
                   <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface"
                     data-design-text-token="title-md">WhatsApp Win-Back</h3>
@@ -692,12 +705,11 @@
             class="rounded-xl bg-brand-dark text-on-brand-dark p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
             <div class="lg:col-span-7 flex flex-col gap-gutter-md items-start">
               <div class="flex flex-wrap items-center gap-gutter-sm">
-                <span class="w-11 h-11 rounded-lg bg-whatsapp text-on-whatsapp flex items-center justify-center shrink-0"
+                <span class="w-11 h-11 rounded-xl bg-[#25D366] text-white flex items-center justify-center shrink-0 shadow-sm"
                   aria-hidden="true">
-                  <svg viewBox="0 0 32 32" class="w-6 h-6 fill-current" xmlns="http://www.w3.org/2000/svg">
+                  <svg viewBox="0 0 16 16" class="w-6 h-6 fill-current">
                     <path
-                      d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.347.613 4.64 1.773 6.667L2.667 29.333l6.84-1.747A13.28 13.28 0 0 0 16.004 29.333C23.368 29.333 29.333 23.36 29.333 16S23.368 2.667 16.004 2.667zm7.76 18.893c-.333.933-1.933 1.787-2.667 1.893-.68.107-1.547.147-2.493-.16-.573-.187-1.32-.427-2.267-.84-3.987-1.72-6.587-5.733-6.787-6-.2-.267-1.627-2.16-1.627-4.12s1.027-2.92 1.387-3.32c.36-.4.787-.507 1.053-.507.267 0 .533.013.76.013.24 0 .56-.093.88.667.333.787 1.12 2.747 1.213 2.947.093.2.16.44.027.707-.133.267-.2.44-.4.667-.2.227-.413.507-.587.68-.2.2-.4.413-.173.813.227.4 1.013 1.667 2.173 2.707 1.493 1.333 2.747 1.747 3.147 1.947.4.2.627.173.867-.093.24-.267 1.013-1.187 1.28-1.587.267-.4.533-.333.893-.2.36.133 2.307 1.093 2.707 1.293.4.2.667.293.76.453.093.16.093.933-.24 1.867z">
-                    </path>
+                      d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
                   </svg>
                 </span>
                 <span
@@ -745,9 +757,12 @@
               <div class="pt-gutter-xs flex flex-wrap items-center gap-gutter-md">
                 <a href="https://wa.me/917014864776?text=Hi%20Yash%2C%20I%27d%20like%20to%20book%20a%20free%20demo%20of%20WhatsApp%20Customer%20Win-Back."
                   target="_blank" rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface px-gutter-lg py-3 font-label text-label-lg transition-colors duration-state-change hover:bg-light-secondary-container">
+                  class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-[#25D366] text-[#0B141A] px-gutter-lg py-3 font-label text-label-lg transition-opacity duration-state-change hover:opacity-90 shadow-sm">
+                  <svg viewBox="0 0 16 16" class="w-5 h-5 fill-current shrink-0" aria-hidden="true">
+                    <path
+                      d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
+                  </svg>
                   <span data-design-text-token="label-lg">Book a Free Demo on WhatsApp</span>
-                  <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
                 </a>
                 <a href="/services/whatsapp-winback"
                   class="font-label text-label-md text-brand-dark-muted hover:text-on-brand-dark underline">
@@ -772,66 +787,117 @@
                   class="winback-tab rounded-full bg-brand-dark-surface text-brand-dark-muted px-3 py-1 font-label text-label-sm">Boutique</button>
               </div>
 
-              <!-- Phone Chat Frame -->
+              <!-- Realistic WhatsApp Phone Chat Mockup -->
               <div id="winback-preview-panel" role="tabpanel" aria-label="Sample WhatsApp message preview"
-                class="rounded-xl overflow-hidden border border-brand-dark-surface bg-light-surface-container dark:bg-dark-surface-container shadow-sm">
-                <div
-                  class="bg-whatsapp text-on-whatsapp px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
-                  <div class="flex items-center gap-gutter-sm">
+                class="rounded-2xl overflow-hidden border border-white/15 shadow-2xl max-w-[380px] w-full mx-auto lg:ml-auto lg:mr-0">
+                <!-- Authentic WhatsApp App Header -->
+                <div class="bg-[#075E54] dark:bg-[#1F2C34] text-white px-2.5 py-2.5 flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-1.5 min-w-0">
+                    <span class="material-symbols-outlined text-[20px] text-white/90 shrink-0"
+                      aria-hidden="true">arrow_back</span>
                     <span id="sample-avatar"
-                      class="w-9 h-9 rounded-full bg-whatsapp-soft text-on-whatsapp-soft flex items-center justify-center font-headline text-label-md shrink-0">SG</span>
-                    <div>
-                      <div class="flex items-center gap-gutter-xs">
-                        <span id="sample-sender" class="font-headline text-label-lg text-on-whatsapp">Spice
+                      class="w-9 h-9 rounded-full bg-[#00A884] text-white flex items-center justify-center font-headline text-label-md shrink-0">SG</span>
+                    <div class="min-w-0 pl-1">
+                      <div class="flex items-center gap-1">
+                        <span id="sample-sender"
+                          class="font-body font-semibold text-[15px] leading-tight text-white truncate">Spice
                           Garden</span>
-                        <span class="material-symbols-outlined text-sm text-whatsapp-soft"
-                          style="font-variation-settings: 'FILL' 1;" aria-hidden="true">verified</span>
+                        <span class="w-4 h-4 rounded-full bg-[#25D366] inline-flex items-center justify-center shrink-0"
+                          title="Official Business Account">
+                          <span class="material-symbols-outlined text-[11px] text-white font-bold"
+                            aria-hidden="true">check</span>
+                        </span>
                       </div>
-                      <p class="font-body text-label-sm text-whatsapp-soft">Official Business Account</p>
+                      <p class="font-body text-[11px] leading-tight text-white/80 truncate">Official Business Account
+                      </p>
                     </div>
                   </div>
-                  <svg viewBox="0 0 32 32" class="w-5 h-5 fill-current text-on-whatsapp shrink-0" aria-hidden="true"
-                    xmlns="http://www.w3.org/2000/svg">
-                    <path
-                      d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.347.613 4.64 1.773 6.667L2.667 29.333l6.84-1.747A13.28 13.28 0 0 0 16.004 29.333C23.368 29.333 29.333 23.36 29.333 16S23.368 2.667 16.004 2.667zm7.76 18.893c-.333.933-1.933 1.787-2.667 1.893-.68.107-1.547.147-2.493-.16-.573-.187-1.32-.427-2.267-.84-3.987-1.72-6.587-5.733-6.787-6-.2-.267-1.627-2.16-1.627-4.12s1.027-2.92 1.387-3.32c.36-.4.787-.507 1.053-.507.267 0 .533.013.76.013.24 0 .56-.093.88.667.333.787 1.12 2.747 1.213 2.947.093.2.16.44.027.707-.133.267-.2.44-.4.667-.2.227-.413.507-.587.68-.2.2-.4.413-.173.813.227.4 1.013 1.667 2.173 2.707 1.493 1.333 2.747 1.747 3.147 1.947.4.2.627.173.867-.093.24-.267 1.013-1.187 1.28-1.587.267-.4.533-.333.893-.2.36.133 2.307 1.093 2.707 1.293.4.2.667.293.76.453.093.16.093.933-.24 1.867z">
-                    </path>
-                  </svg>
+                  <div class="flex items-center gap-3 pr-1 text-white/90 shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[19px]">videocam</span>
+                    <span class="material-symbols-outlined text-[18px]">call</span>
+                    <span class="material-symbols-outlined text-[19px]">more_vert</span>
+                  </div>
                 </div>
 
-                <!-- Chat Canvas -->
-                <div class="p-gutter-md bg-light-surface-container dark:bg-dark-surface-container-low flex flex-col gap-gutter-sm">
+                <!-- Authentic WhatsApp Doodle Wallpaper Canvas -->
+                <div class="wa-chat-wallpaper px-3 py-3.5 flex flex-col gap-2.5">
                   <div
-                    class="self-center rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant px-3 py-0.5 font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    class="self-center rounded-md bg-white/90 dark:bg-[#182229] shadow-sm px-2.5 py-0.5 font-body text-[11px] font-medium tracking-wide text-[#54656F] dark:text-[#8696A0]">
                     TODAY
                   </div>
 
                   <div
-                    class="max-w-sm rounded-lg rounded-tl-none bg-light-surface-container-lowest dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant shadow-sm overflow-hidden">
-                    <div class="p-gutter-md flex flex-col gap-gutter-sm">
-                      <p id="sample-text"
-                        class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface leading-relaxed">
-                        Hi Rahul! It&#39;s been a while since your last visit to Spice Garden, and we&#39;ve missed
-                        you! Enjoy a free dessert with your next meal. Use code <strong
-                          class="font-mono text-mono-sm text-on-whatsapp-soft bg-whatsapp-soft px-1.5 py-0.5 rounded-sm">COMEBACK10</strong>
-                        at the billing counter. Valid till Sunday.
-                      </p>
-                      <div class="flex items-center justify-between pt-gutter-xs">
-                        <span id="sample-code"
-                          class="font-mono text-mono-sm bg-whatsapp-soft text-on-whatsapp-soft px-2 py-0.5 rounded-sm">COMEBACK10</span>
-                        <span
-                          class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">11:42
-                          AM</span>
-                      </div>
-                    </div>
+                    class="self-center max-w-[92%] rounded-lg bg-[#FFF3C7] dark:bg-[#182229] px-2.5 py-1 text-center font-body text-[10.5px] leading-snug text-[#54656F] dark:text-[#FFD279] shadow-sm">
+                    This business uses a secure service from Meta to manage this chat.
+                  </div>
+
+                  <!-- Incoming Message Bubble with Tail -->
+                  <div class="relative max-w-[90%] pl-2 flex flex-col gap-1">
+                    <svg class="absolute left-0 top-0 w-2.5 h-3.5 text-white dark:text-[#202C33]" viewBox="0 0 10 14"
+                      aria-hidden="true">
+                      <path fill="currentColor" d="M10 0H1.5C.3 0-.4 1.3.3 2.3L10 14V0z" />
+                    </svg>
+
                     <div
-                      class="border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-2 divide-x divide-light-outline-variant dark:divide-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container">
-                      <span class="py-2 text-center font-label text-label-sm text-light-primary dark:text-dark-primary">Show
-                        Code at Billing</span>
+                      class="rounded-lg rounded-tl-none bg-white dark:bg-[#202C33] shadow-[0_1px_1px_rgba(11,20,26,0.13)] overflow-hidden">
+                      <div class="px-3 pt-2.5 pb-2">
+                        <p id="sample-greeting"
+                          class="font-body text-[13.5px] font-medium leading-snug text-[#111B21] dark:text-[#E9EDEF]">
+                          Hi Rahul! &#x1F60A;
+                        </p>
+                        <p id="sample-text"
+                          class="mt-1.5 font-body text-[13px] leading-[1.45] text-[#111B21] dark:text-[#E9EDEF]">
+                          It&#39;s been a while since your last visit to <strong class="font-semibold">Spice
+                            Garden</strong>, and we&#39;ve missed you! Enjoy a <strong class="font-semibold">free
+                            dessert</strong> with your next meal.
+                        </p>
+                        <p id="sample-code-line"
+                          class="mt-1.5 font-body text-[13px] leading-[1.45] text-[#111B21] dark:text-[#E9EDEF]">
+                          Use code <strong id="sample-code"
+                            class="font-mono text-[12px] font-semibold text-[#111B21] dark:text-[#E9EDEF] bg-[#E7F8EE] dark:bg-[#005C4B] px-1.5 py-0.5 rounded">COMEBACK10</strong>
+                          at the billing counter. Valid till Sunday.
+                        </p>
+                        <div class="mt-2 flex items-end justify-between gap-2">
+                          <span class="font-body text-[11px] text-[#667781] dark:text-[#8696A0]">Tap below to use offer
+                            or opt out</span>
+                          <span
+                            class="font-body text-[10.5px] leading-none text-[#667781] dark:text-[#8696A0] tabular-nums shrink-0">11:42
+                            AM</span>
+                        </div>
+                      </div>
+
+                      <!-- Attached WhatsApp Business Quick Action Buttons -->
+                      <button type="button" id="copy-sample-code-btn"
+                        class="w-full border-t border-[#E9EDEF] dark:border-[#2A3942] py-2 px-3 flex items-center justify-center gap-1.5 font-body font-medium text-[13px] text-[#027EB5] dark:text-[#53BDEB] hover:bg-[#F5F6F6] dark:hover:bg-[#182229] transition-colors">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">content_copy</span>
+                        <span id="copy-code-label">Copy code</span>
+                      </button>
                       <span
-                        class="py-2 text-center font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Stop
-                        promotions</span>
+                        class="w-full border-t border-[#E9EDEF] dark:border-[#2A3942] py-2 px-3 flex items-center justify-center gap-1.5 font-body font-medium text-[13px] text-[#027EB5] dark:text-[#53BDEB]">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">block</span>
+                        <span>Stop promotions</span>
+                      </span>
                     </div>
                   </div>
+                </div>
+
+                <!-- Authentic WhatsApp Input Bar -->
+                <div class="bg-[#F0F2F5] dark:bg-[#1F2C34] px-2 py-2 flex items-center gap-2" aria-hidden="true">
+                  <div
+                    class="flex-1 rounded-full bg-white dark:bg-[#2A3942] px-3 py-1.5 flex items-center justify-between gap-2 shadow-sm">
+                    <div class="flex items-center gap-2 text-[#54656F] dark:text-[#8696A0]">
+                      <span class="material-symbols-outlined text-[19px]">mood</span>
+                      <span class="font-body text-[13px]">Message</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-[#54656F] dark:text-[#8696A0]">
+                      <span class="material-symbols-outlined text-[18px] rotate-45">attach_file</span>
+                      <span class="material-symbols-outlined text-[18px]">photo_camera</span>
+                    </div>
+                  </div>
+                  <span
+                    class="w-9 h-9 rounded-full bg-[#00A884] text-white flex items-center justify-center shrink-0 shadow-sm">
+                    <span class="material-symbols-outlined text-[19px]">mic</span>
+                  </span>
                 </div>
               </div>
             </div>
@@ -1597,7 +1663,11 @@
               </a>
               <a href="https://wa.me/917014864776" target="_blank" rel="noopener noreferrer"
                 class="flex items-center gap-gutter-sm hover:text-whatsapp">
-                <span class="material-symbols-outlined text-whatsapp text-lg" aria-hidden="true">chat</span>
+                <svg viewBox="0 0 16 16" class="w-[18px] h-[18px] fill-current text-whatsapp shrink-0"
+                  aria-hidden="true">
+                  <path
+                    d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
+                </svg>
                 <span>Chat directly on WhatsApp</span>
               </a>
               <a href="mailto:hello@designdynamo.in"
@@ -1762,7 +1832,10 @@
       </a>
       <a href="https://wa.me/917014864776" target="_blank" rel="noopener noreferrer"
         class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-whatsapp text-on-whatsapp py-2 font-label text-label-sm">
-        <span class="material-symbols-outlined text-base" aria-hidden="true">chat</span>
+        <svg viewBox="0 0 16 16" class="w-4 h-4 fill-current shrink-0" aria-hidden="true">
+          <path
+            d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
+        </svg>
         <span>WhatsApp</span>
       </a>
       <a href="#contact"
@@ -1837,25 +1910,55 @@
         restaurant: {
           avatar: 'SG',
           sender: 'Spice Garden',
+          greeting: 'Hi Rahul! \uD83D\uDE0A',
+          bodyLead: "It's been a while since your last visit to ",
+          bodyBiz: 'Spice Garden',
+          bodyMid: ", and we've missed you! Enjoy a ",
+          bodyOffer: 'free dessert',
+          bodyEnd: ' with your next meal.',
           code: 'COMEBACK10',
-          prefix: "Hi Rahul! It's been a while since your last visit to Spice Garden, and we've missed you! Enjoy a free dessert with your next meal. Use code ",
-          suffix: ' at the billing counter. Valid till Sunday.'
+          codeSuffix: ' at the billing counter. Valid till Sunday.'
         },
         clinic: {
           avatar: 'GS',
           sender: 'Glow Skin & Dental Studio',
+          greeting: 'Hi Priya! \u2728',
+          bodyLead: "It's been 30 days since your last visit to ",
+          bodyBiz: 'Glow Studio',
+          bodyMid: '! Book a quick follow-up or cleanup this week and enjoy ',
+          bodyOffer: '15% off',
+          bodyEnd: '.',
           code: 'GLOW15',
-          prefix: "Hi Priya! It's been 30 days since your last visit to Glow Studio! Book a quick follow-up or cleanup this week and enjoy 15% off with code ",
-          suffix: ' at reception. Valid till Sunday.'
+          codeSuffix: ' at reception. Valid till Sunday.'
         },
         boutique: {
           avatar: 'JL',
           sender: 'Jaipur Looms Boutique',
+          greeting: 'Hi Ananya! \uD83D\uDC90',
+          bodyLead: 'Our fresh festive handloom edit just arrived at ',
+          bodyBiz: 'Jaipur Looms',
+          bodyMid: '! As a returning guest, enjoy ',
+          bodyOffer: '₹500 off',
+          bodyEnd: ' your next purchase.',
           code: 'VIP500',
-          prefix: 'Hi Ananya! Our fresh festive handloom edit just arrived at Jaipur Looms! As a returning guest, enjoy ₹500 off your next purchase with code ',
-          suffix: ' at checkout. Valid till Sunday.'
+          codeSuffix: ' at checkout. Valid till Sunday.'
         }
       };
+
+      var activeWinbackCode = 'COMEBACK10';
+      var copyCodeBtn = document.getElementById('copy-sample-code-btn');
+      var copyCodeLabel = document.getElementById('copy-code-label');
+      if (copyCodeBtn && copyCodeLabel) {
+        copyCodeBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(activeWinbackCode).catch(function () { });
+          }
+          copyCodeLabel.textContent = 'Copied ' + activeWinbackCode;
+          setTimeout(function () {
+            copyCodeLabel.textContent = 'Copy code';
+          }, 1800);
+        });
+      }
 
       var winbackTabs = document.querySelectorAll('.winback-tab');
       winbackTabs.forEach(function (tab) {
@@ -1863,19 +1966,40 @@
           var key = tab.getAttribute('data-winback-key');
           var data = winbackSamples[key];
           if (!data) return;
+          activeWinbackCode = data.code;
           document.getElementById('sample-avatar').textContent = data.avatar;
           document.getElementById('sample-sender').textContent = data.sender;
-          document.getElementById('sample-code').textContent = data.code;
+          document.getElementById('sample-greeting').textContent = data.greeting;
+
           var sampleText = document.getElementById('sample-text');
           if (sampleText) {
             sampleText.textContent = '';
-            sampleText.appendChild(document.createTextNode(data.prefix));
-            var strongEl = document.createElement('strong');
-            strongEl.className = 'font-mono text-mono-sm text-on-whatsapp-soft bg-whatsapp-soft px-1.5 py-0.5 rounded-sm';
-            strongEl.textContent = data.code;
-            sampleText.appendChild(strongEl);
-            sampleText.appendChild(document.createTextNode(data.suffix));
+            sampleText.appendChild(document.createTextNode(data.bodyLead));
+            var bizEl = document.createElement('strong');
+            bizEl.className = 'font-semibold';
+            bizEl.textContent = data.bodyBiz;
+            sampleText.appendChild(bizEl);
+            sampleText.appendChild(document.createTextNode(data.bodyMid));
+            var offerEl = document.createElement('strong');
+            offerEl.className = 'font-semibold';
+            offerEl.textContent = data.bodyOffer;
+            sampleText.appendChild(offerEl);
+            sampleText.appendChild(document.createTextNode(data.bodyEnd));
           }
+
+          var codeLine = document.getElementById('sample-code-line');
+          if (codeLine) {
+            codeLine.textContent = '';
+            codeLine.appendChild(document.createTextNode('Use code '));
+            var strongEl = document.createElement('strong');
+            strongEl.id = 'sample-code';
+            strongEl.className = 'font-mono text-[12px] font-semibold text-[#111B21] dark:text-[#E9EDEF] bg-[#E7F8EE] dark:bg-[#005C4B] px-1.5 py-0.5 rounded';
+            strongEl.textContent = data.code;
+            codeLine.appendChild(strongEl);
+            codeLine.appendChild(document.createTextNode(data.codeSuffix));
+          }
+
+          if (copyCodeLabel) copyCodeLabel.textContent = 'Copy code';
           winbackTabs.forEach(function (el) {
             var active = el === tab;
             el.setAttribute('aria-selected', String(active));
